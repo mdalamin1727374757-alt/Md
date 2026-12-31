@@ -1,0 +1,78 @@
+# বিল্ট-ইন খারাপ শব্দ (পুরো শব্দ মিললে তবেই ধরা হয়)। নিজের শব্দ যোগ করতে /addword
+# বাংলা
+চোদ
+চুদি
+চুদা
+চোদা
+চুদির
+চোদন
+চুদাচুদি
+চোদাচুদি
+মাদারচোদ
+মাদারচোত
+বাইনচোদ
+বানচোদ
+বোকাচোদা
+খানকি
+খানকির
+খানকী
+মাগি
+মাগী
+মাগির
+বেশ্যা
+হারামজাদা
+হারামজাদী
+শুয়োরের বাচ্চা
+শুওরের বাচ্চা
+কুত্তার বাচ্চা
+বাল
+বালের
+ভোদা
+গুদমারানি
+পোঁদ
+নটি মাগি
+চুতমারানি
+# বাংলিশ
+choda
+chudi
+chudir
+chuda
+chodon
+madarchod
+madarchot
+bainchod
+banchod
+bokachoda
+khanki
+khankir
+magi
+magir
+haramjada
+haramjadi
+kuttar baccha
+bhenchod
+behenchod
+chutiya
+# English
+fuck
+fucking
+fucker
+motherfucker
+bitch
+asshole
+bastard
+slut
+whore
+porn
+porno
+xxx
+nude
+nudes
+sex video
+সেক্স ভিডিও
+পর্ন
+# জুয়া ও প্রতারণা
+casino
+betting tips
+1xbet
+স্ক্যাম
